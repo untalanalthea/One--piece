@@ -1,0 +1,55 @@
+/* About One Piece Section */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.about-text {
+  flex: 1;
+  color: #fff;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  color: #ff3366;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.about-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.about-stats div {
+  text-align: center;
+}
+
+.about-stats h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.about-stats p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.about-image img {
+  max-width: 450px;
+  border-radius: 15px;
+  border: 3px solid #ffcc00;
+  box-shadow: 0 0 20px rgba(255, 204, 0, 0.5);
+}
+body {
+      position: relative;
+    }
